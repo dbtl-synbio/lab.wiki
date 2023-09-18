@@ -11,4 +11,7 @@ Welcome to the CSBG-DBDL joint lab wiki!
 1. Genome-scale models simulation
 1. Introduction to machine learning with Matlab/Python
 
-About the labs.
+# About the labs
+
+* [CSBG](https://noisynbio.org/)
+* [DBDL](https://carbonelllab.org/)
